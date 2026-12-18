@@ -10,12 +10,10 @@ from __future__ import annotations
 
 import argparse
 import json
-import platform
 import subprocess
 import sys
 import webbrowser
 from dataclasses import dataclass
-from pathlib import Path
 
 
 CATALOG = [
